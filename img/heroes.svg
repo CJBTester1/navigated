@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-labelledby="t"><title id="t">Three friendly NeuroHero characters with a magnifying glass, a compass and a heart shield</title>
+  <rect width="480" height="360" rx="32" fill="#0f172a"/>
+  <circle cx="240" cy="200" r="150" fill="#1e293b"/>
+  <circle cx="240" cy="200" r="126" fill="none" stroke="#6366f1" stroke-opacity=".4" stroke-width="2" stroke-dasharray="4 8"/>
+  <path d="M240 24 L248 48 L272 56 L248 64 L240 88 L232 64 L208 56 L232 48 Z" fill="#f59e0b"/>
+  <g transform="translate(14 110) scale(.62)">
+  <ellipse cx="120" cy="214" rx="52" ry="8" fill="#000" opacity=".25"/>
+  <rect x="72" y="140" width="96" height="76" rx="38" fill="#4f46e5"/>
+  <circle cx="120" cy="104" r="50" fill="#818cf8"/>
+  <circle cx="102" cy="108" r="6" fill="#0f172a"/><circle cx="138" cy="108" r="6" fill="#0f172a"/>
+  <circle cx="104" cy="106" r="2" fill="#fff"/><circle cx="140" cy="106" r="2" fill="#fff"/>
+  <path d="M106 124 Q120 136 134 124" fill="none" stroke="#0f172a" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="92" cy="122" r="6" fill="#f87171" opacity=".5"/><circle cx="148" cy="122" r="6" fill="#f87171" opacity=".5"/>
+  <path d="M120 56 L125 70 L139 75 L125 80 L120 94 L115 80 L101 75 L115 70 Z" fill="#f59e0b"/>
+  <line x1="160" y1="178" x2="190" y2="208" stroke="#f59e0b" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="148" cy="166" r="24" fill="#f59e0b" fill-opacity=".25" stroke="#fbbf24" stroke-width="7"/>
+  <path d="M138 160 Q143 153 152 154" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  </g><g transform="translate(166 70) scale(.65)">
+  <ellipse cx="120" cy="214" rx="52" ry="8" fill="#000" opacity=".25"/>
+  <rect x="72" y="140" width="96" height="76" rx="38" fill="#4f46e5"/>
+  <circle cx="120" cy="104" r="50" fill="#818cf8"/>
+  <circle cx="102" cy="108" r="6" fill="#0f172a"/><circle cx="138" cy="108" r="6" fill="#0f172a"/>
+  <circle cx="104" cy="106" r="2" fill="#fff"/><circle cx="140" cy="106" r="2" fill="#fff"/>
+  <path d="M106 124 Q120 136 134 124" fill="none" stroke="#0f172a" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="92" cy="122" r="6" fill="#f87171" opacity=".5"/><circle cx="148" cy="122" r="6" fill="#f87171" opacity=".5"/>
+  <path d="M120 56 L125 70 L139 75 L125 80 L120 94 L115 80 L101 75 L115 70 Z" fill="#f59e0b"/>
+  <circle cx="120" cy="190" r="14" fill="none" stroke="#f59e0b" stroke-width="4"/><path d="M120 180 L124 190 L120 200 L116 190 Z" fill="#f59e0b"/>
+  </g><g transform="translate(270 110) scale(.62)">
+  <ellipse cx="120" cy="214" rx="52" ry="8" fill="#000" opacity=".25"/>
+  <rect x="72" y="140" width="96" height="76" rx="38" fill="#4f46e5"/>
+  <circle cx="120" cy="104" r="50" fill="#818cf8"/>
+  <circle cx="102" cy="108" r="6" fill="#0f172a"/><circle cx="138" cy="108" r="6" fill="#0f172a"/>
+  <circle cx="104" cy="106" r="2" fill="#fff"/><circle cx="140" cy="106" r="2" fill="#fff"/>
+  <path d="M106 124 Q120 136 134 124" fill="none" stroke="#0f172a" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="92" cy="122" r="6" fill="#f87171" opacity=".5"/><circle cx="148" cy="122" r="6" fill="#f87171" opacity=".5"/>
+  <path d="M120 56 L125 70 L139 75 L125 80 L120 94 L115 80 L101 75 L115 70 Z" fill="#f59e0b"/>
+  <path d="M120 150 L156 160 V184 Q156 206 120 220 Q84 206 84 184 V160 Z" fill="#1e293b" stroke="#fbbf24" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M120 206 C100 192 98 176 108 172 C114 170 118 174 120 178 C122 174 126 170 132 172 C142 176 140 192 120 206 Z" fill="#f87171"/>
+  </g>
+</svg>

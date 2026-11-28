@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="t"><title id="t">NeuroHero with a clock for time management</title>
+  <rect width="240" height="240" rx="32" fill="#0f172a"/><circle cx="120" cy="120" r="104" fill="#1e293b"/>
+  <ellipse cx="120" cy="214" rx="52" ry="8" fill="#000" opacity=".25"/>
+  <rect x="72" y="140" width="96" height="76" rx="38" fill="#4f46e5"/>
+  <circle cx="120" cy="104" r="50" fill="#818cf8"/>
+  <circle cx="102" cy="108" r="6" fill="#0f172a"/><circle cx="138" cy="108" r="6" fill="#0f172a"/>
+  <circle cx="104" cy="106" r="2" fill="#fff"/><circle cx="140" cy="106" r="2" fill="#fff"/>
+  <path d="M106 124 Q120 136 134 124" fill="none" stroke="#0f172a" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="92" cy="122" r="6" fill="#f87171" opacity=".5"/><circle cx="148" cy="122" r="6" fill="#f87171" opacity=".5"/>
+  <path d="M120 56 L125 70 L139 75 L125 80 L120 94 L115 80 L101 75 L115 70 Z" fill="#f59e0b"/>
+  <circle cx="172" cy="176" r="30" fill="#f8fafc" stroke="#f59e0b" stroke-width="7"/>
+  <path d="M172 158 V176 L184 184" fill="none" stroke="#0f172a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="172" cy="176" r="3" fill="#0f172a"/>
+  <path d="M158 142 L166 150 M186 142 L178 150" stroke="#f59e0b" stroke-width="5" stroke-linecap="round"/>
+</svg>

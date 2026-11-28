@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Articles, videos, playlists, and tools curated for neurodivergent minds. Your field guide to navigating a divergent brain — Navigated Knowledge Base.">
+  <title>Knowledge Base — Navigated</title>
+
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="src/styles.css">
+  <link rel="canonical" href="https://cjbtester1.github.io/navigated/learn.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Navigated">
+  <meta property="og:title" content="Knowledge Base — Navigated">
+  <meta property="og:url" content="https://cjbtester1.github.io/navigated/learn.html">
+
+  <!-- Security Headers -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'self'; object-src 'none';">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="DENY">
+  <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
+</head>
+<body>
+
+  <!-- Skip to content -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ============================
+       HEADER / NAVIGATION
+       ============================ -->
+  <header class="site-header" id="site-header" role="banner">
+    <div class="container header-inner">
+
+      <!-- Logo -->
+      <a class="logo" href="index.html" aria-label="Navigated — go to homepage">
+        <svg class="logo-icon" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true" focusable="false">
+          <circle cx="14" cy="14" r="12" stroke="var(--primary-light)" stroke-width="2"/>
+          <circle cx="14" cy="14" r="3" fill="var(--accent)"/>
+          <line x1="14" y1="2" x2="14" y2="6" stroke="var(--primary-light)" stroke-width="2" stroke-linecap="round"/>
+          <line x1="14" y1="22" x2="14" y2="26" stroke="var(--primary-light)" stroke-width="2" stroke-linecap="round"/>
+          <line x1="2" y1="14" x2="6" y2="14" stroke="var(--primary-light)" stroke-width="2" stroke-linecap="round"/>
+          <line x1="22" y1="14" x2="26" y2="14" stroke="var(--primary-light)" stroke-width="2" stroke-linecap="round"/>
+          <line x1="14" y1="2" x2="17" y2="7" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span class="logo-text">Navigated</span>
+      </a>
+
+      <!-- Primary Nav -->
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html#flowtypes">FlowType</a>
+        <a class="nav-link" href="index.html#tools">Tools</a>
+        <a class="nav-link nav-link--active" href="learn.html" aria-current="page">Learn</a>
+        <a class="nav-link nav-cta" href="index.html#flowtypes">Start Journey <span aria-hidden="true">&rarr;</span></a>
+      </nav>
+
+      <!-- Controls -->
+      <div class="header-controls">
+        <!-- Accessibility Settings -->
+        <button class="a11y-toggle-btn" id="a11y-toggle-btn" type="button" aria-label="Open accessibility settings" aria-haspopup="dialog">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="4" r="1"/>
+            <path d="M12 6v4"/>
+            <path d="M6 10l6 2 6-2"/>
+            <path d="M9 14l-2 8"/>
+            <path d="M15 14l2 8"/>
+          </svg>
+        </button>
+
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark mode">
+          <!-- Sun icon -->
+          <svg class="theme-icon theme-icon--sun" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="2"/>
+            <line x1="12" y1="1" x2="12" y2="3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <line x1="12" y1="21" x2="12" y2="23" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <line x1="1" y1="12" x2="3" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <line x1="21" y1="12" x2="23" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <!-- Moon icon -->
+          <svg class="theme-icon theme-icon--moon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+
+        <!-- Hamburger -->
+        <button class="hamburger" id="hamburger" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ============================
+       MAIN CONTENT
+       ============================ -->
+  <main id="main-content">
+
+    <!-- ============================
+         HERO SECTION
+         ============================ -->
+    <section class="learn-hero-section" aria-labelledby="learn-hero-title">
+
+      <!-- Topographic animated background (reuses existing topo-path styles) -->
+      <div class="hero-bg" aria-hidden="true">
+        <svg class="topo-svg" viewBox="0 0 1440 500" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+          <path class="topo-path topo-path--1" d="M-100,250 C150,150 350,320 550,210 C750,100 950,280 1150,170 C1350,60 1440,220 1600,140"/>
+          <path class="topo-path topo-path--2" d="M-100,310 C200,200 400,380 600,260 C800,140 1000,320 1200,210 C1400,100 1500,270 1700,200"/>
+          <path class="topo-path topo-path--3" d="M-100,170 C80,90 280,250 480,140 C680,30 880,200 1080,100 C1280,0 1400,160 1600,80"/>
+          <path class="topo-path topo-path--4" d="M-100,380 C250,270 450,440 650,330 C850,220 1050,400 1250,290 C1450,180 1550,350 1750,280"/>
+          <path class="topo-path topo-path--3" d="M-100,80 C50,30 240,160 440,70 C640,-20 840,130 1040,40 C1240,-40 1380,100 1580,30"/>
+        </svg>
+        <div class="hero-dots"></div>
+      </div>
+
+      <div class="container learn-hero-content">
+        <div class="hero-eyebrow">
+          <span class="eyebrow-dot"></span>
+          <span>Knowledge Trail</span>
+        </div>
+        <h1 class="display-text learn-hero-title" id="learn-hero-title">
+          Your field guide to navigating
+          <span class="headline-accent">a divergent mind.</span>
+        </h1>
+        <p class="learn-hero-sub">
+          Articles, videos, playlists, and tools — curated for how your brain actually works. No jargon, no shame, no "just try harder." Just real maps for real terrain.
+        </p>
+
+        <!-- Stats bar -->
+        <div class="learn-stats" aria-label="Library overview">
+          <div class="learn-stat">
+            <span class="learn-stat__number">13</span>
+            <span class="learn-stat__label">Resources</span>
+          </div>
+          <div class="learn-stat-divider" aria-hidden="true"></div>
+          <div class="learn-stat">
+            <span class="learn-stat__number">5</span>
+            <span class="learn-stat__label">Formats</span>
+          </div>
+          <div class="learn-stat-divider" aria-hidden="true"></div>
+          <div class="learn-stat">
+            <span class="learn-stat__number">Free</span>
+            <span class="learn-stat__label">Always</span>
+          </div>
+          <div class="learn-stat-divider" aria-hidden="true"></div>
+          <div class="learn-stat">
+            <span class="learn-stat__number">1</span>
+            <span class="learn-stat__label">Course coming</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================
+         FEATURED COURSE SECTION
+         ============================ -->
+    <section class="section learn-featured-section" aria-labelledby="course-title">
+      <div class="container">
+
+        <div class="section-header">
+          <div class="section-eyebrow">Coming Soon</div>
+          <h2 class="h2" id="course-section-title">The Flagship Course</h2>
+          <p class="section-intro">A structured journey through self-understanding — built specifically for divergent navigators.</p>
+        </div>
+
+        <article class="learn-course-card reveal-card" aria-labelledby="course-title">
+
+          <!-- Visual column -->
+          <div class="learn-course-visual" aria-hidden="true">
+            <span class="learn-course-ribbon">Coming Soon</span>
+            <!-- Mountain path SVG illustration -->
+            <svg width="260" height="220" viewBox="0 0 260 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Mountain silhouette -->
+              <path d="M0 200 L60 80 L90 120 L130 30 L170 100 L200 60 L260 200 Z" fill="var(--primary)" opacity="0.06"/>
+              <path d="M0 200 L60 80 L90 120 L130 30 L170 100 L200 60 L260 200" stroke="var(--primary-light)" stroke-width="1.5" fill="none" opacity="0.3"/>
+              <!-- Path winding up -->
+              <path d="M20 195 C50 170 70 155 85 135 C100 115 108 108 118 90 C126 74 128 52 130 30" stroke="var(--accent)" stroke-width="2.5" fill="none" stroke-dasharray="6 4" stroke-linecap="round"/>
+              <!-- Waypoint circles -->
+              <circle cx="85" cy="135" r="7" fill="var(--primary-light)" opacity="0.7"/>
+              <circle cx="85" cy="135" r="3.5" fill="var(--surface)"/>
+              <circle cx="118" cy="90" r="7" fill="var(--primary-light)" opacity="0.7"/>
+              <circle cx="118" cy="90" r="3.5" fill="var(--surface)"/>
+              <circle cx="130" cy="30" r="10" fill="var(--accent)"/>
+              <circle cx="130" cy="30" r="5" fill="var(--surface)"/>
+              <!-- Summit flag -->
+              <line x1="130" y1="20" x2="130" y2="2" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"/>
+              <path d="M130 2 L145 8 L130 14 Z" fill="var(--accent)"/>
+              <!-- Topographic rings -->
+              <ellipse cx="130" cy="200" rx="120" ry="18" stroke="var(--border)" stroke-width="1" fill="none" stroke-dasharray="3 6"/>
+              <ellipse cx="130" cy="180" rx="90" ry="14" stroke="var(--border)" stroke-width="1" fill="none" stroke-dasharray="3 6" opacity="0.7"/>
+              <ellipse cx="130" cy="158" rx="60" ry="10" stroke="var(--border)" stroke-width="1" fill="none" stroke-dasharray="3 6" opacity="0.5"/>
+              <!-- Module dots at bottom -->
+              <circle cx="40" cy="210" r="4" fill="var(--primary-light)" opacity="0.4"/>
+              <circle cx="80" cy="210" r="4" fill="var(--primary-light)" opacity="0.5"/>
+              <circle cx="120" cy="210" r="4" fill="var(--primary-light)" opacity="0.6"/>
+              <circle cx="160" cy="210" r="4" fill="var(--primary-light)" opacity="0.7"/>
+              <circle cx="200" cy="210" r="4" fill="var(--primary-light)" opacity="0.85"/>
+              <circle cx="240" cy="210" r="4" fill="var(--accent)"/>
+            </svg>
+          </div>
+
+          <!-- Content column -->
+          <div class="learn-course-content">
+            <div class="guide-meta">
+              <span class="guide-tag learn-course-tag">COURSE</span>
+              <span class="learn-course-coming-badge">&#x1F9ED; Coming Q3 2025</span>
+            </div>
+
+            <h2 class="h2" id="course-title">Chart Your Own Course:<br>A 6-Week Navigation Program</h2>
+
+            <p class="learn-course-desc">
+              A structured journey through your FlowType — from self-understanding to daily systems that actually stick. Six modules, self-paced, designed around how divergent minds learn best. No homework guilt. No rigid schedules. Just your path, at your pace.
+            </p>
+
+            <div class="learn-course-meta">
+              <div class="learn-course-meta-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                6 Modules
+              </div>
+              <div class="learn-course-meta-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2" stroke="currentColor" stroke-width="2"/><line x1="16" y1="2" x2="16" y2="6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="8" y1="2" x2="8" y2="6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="3" y1="10" x2="21" y2="10" stroke="currentColor" stroke-width="2"/></svg>
+                Launches Q3 2025
+              </div>
+              <div class="learn-course-meta-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/><polyline points="12 6 12 12 16 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Self-paced
+              </div>
+            </div>
+
+            <!-- Module preview pills -->
+            <div class="learn-course-modules" aria-label="Course modules">
+              <span class="learn-module-pill">1. Orientation</span>
+              <span class="learn-module-pill">2. Your FlowType</span>
+              <span class="learn-module-pill">3. Time &amp; Energy</span>
+              <span class="learn-module-pill">4. Focus Systems</span>
+              <span class="learn-module-pill">5. Emotional Navigation</span>
+              <span class="learn-module-pill">6. Sustaining the Path</span>
+            </div>
+
+            <div class="learn-course-actions">
+              <a class="btn btn-primary btn-large" href="#waitlist">
+                Waitlist coming soon
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <span class="learn-course-spots">Waitlist opening soon</span>
+            </div>
+          </div>
+
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================
+         RESOURCE LIBRARY SECTION
+         ============================ -->
+    <section class="section learn-library-section" id="library" aria-labelledby="library-title">
+      <div class="container">
+
+        <div class="section-header">
+          <div class="section-eyebrow">Resource Library</div>
+          <h2 class="h2" id="library-title">All Resources</h2>
+          <p class="section-intro">
+            Filter by format, or browse everything. Each resource is tagged so you can find what your brain needs right now.
+          </p>
+        </div>
+
+        <!-- Filter tabs -->
+        <div class="filter-tabs" role="tablist" aria-label="Filter resources by type">
+          <button class="filter-tab active" role="tab" aria-selected="true"  data-filter="all">All</button>
+          <button class="filter-tab" role="tab" aria-selected="false" data-filter="articles">Articles</button>
+          <button class="filter-tab" role="tab" aria-selected="false" data-filter="videos">Videos</button>
+          <button class="filter-tab" role="tab" aria-selected="false" data-filter="music">Music</button>
+          <button class="filter-tab" role="tab" aria-selected="false" data-filter="tools">Tools</button>
+        </div>
+
+        <!-- Resource grid -->
+        <div class="learn-grid" id="learn-grid" aria-label="Resource library">
+
+          <!-- ===== ARTICLES ===== -->
+
+          <article class="learn-card learn-card--article reveal-card" data-category="articles">
+            <span class="learn-card-icon" aria-hidden="true">&#x1F9E0;</span>
+            <div class="learn-card-body">
+              <div class="guide-meta">
+                <span class="guide-tag guide-tag--focus">FOCUS</span>
+                <span class="guide-read-time">5 min read</span>
+              </div>
+              <h3 class="guide-title">Deep Focus: Working with your brain's natural intensity</h3>
+              <p class="guide-excerpt">Hyperfocus isn't a problem to solve — it's a navigation mode waiting for the right terrain. Learn to recognize the conditions that trigger your deepest focus states and how to move into them intentionally.</p>
+              <a href="#" class="guide-link">
+                Read the guide
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="learn-card learn-card--article reveal-card" data-category="articles">
+            <span class="learn-card-icon" aria-hidden="true">&#x1F9D7;</span>
+            <div class="learn-card-body">
+              <div class="guide-meta">
+                <span class="guide-tag guide-tag--emotional">EMOTIONAL</span>
+                <span class="guide-read-time">7 min read</span>
+              </div>
+              <h3 class="guide-title">Navigating Rejection Sensitivity: When small cues feel like cliffs</h3>
+              <p class="guide-excerpt">RSD can turn a delayed text or a flat tone into a four-alarm spiral. Here's how to map the terrain before you fall off the edge — and how to find your footing when you do.</p>
+              <a href="#" class="guide-link">
+                Read the guide
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="learn-card learn-card--article reveal-card" data-category="articles">
+            <span class="learn-card-icon" aria-hidden="true">&#x1F5FA;&#xFE0F;</span>
+            <div class="learn-card-body">
+              <div class="guide-meta">
+                <span class="guide-tag guide-tag--productivity">PRODUCTIVITY</span>
+                <span class="guide-read-time">4 min read</span>
+              </div>
+              <h3 class="guide-title">Time Mapping: Finding your brain's natural rhythm</h3>
+              <p class="guide-excerpt">Your brain doesn't experience time linearly. Time Mapping replaces the standard calendar grid with a terrain model that actually matches how you navigate your days.</p>
+              <a href="#" class="guide-link">
+                Read the guide
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="learn-card learn-card--article reveal-card" data-category="articles">
+            <span class="learn-card-icon" aria-hidden="true">&#x1F52C;</span>
+            <div class="learn-card-body">
+              <div class="guide-meta">
+                <span class="guide-tag learn-tag--research">STRENGTHS</span>
+                <span class="guide-read-time">8 min read</span>
+              </div>
+              <h3 class="guide-title">Understanding Neurodivergent Strengths</h3>
+              <p class="guide-excerpt">A look at the cognitive strengths many neurodivergent people describe — from pattern recognition and associative thinking to character strengths that support wellbeing and goal attainment.</p>
+              <a href="#" class="guide-link">
+                Read the guide
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- ===== VIDEOS ===== -->
+
+          <article class="learn-card learn-card--video reveal-card" data-category="videos">
+            <div class="learn-video-thumb">
+              <!-- Decorative background SVG -->
+              <svg class="learn-video-topo" viewBox="0 0 320 180" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <path d="M-20,100 C60,60 120,130 200,80 C280,30 330,90 360,60" stroke="rgba(99,102,241,.5)" stroke-width="2" fill="none" stroke-dasharray="5 4"/>
+                <path d="M-20,130 C80,80 150,150 240,100 C330,50 360,120 400,90" stroke="rgba(99,102,241,.3)" stroke-width="1.5" fill="none"/>
+                <circle cx="200" cy="80" r="8" fill="rgba(245,158,11,.6)"/>
+                <circle cx="200" cy="80" r="4" fill="rgba(245,158,11,1)"/>
+                <text x="20" y="40" fill="rgba(99,102,241,.12)" font-size="48" font-weight="800" font-family="Inter">🧭</text>
+              </svg>
+              <button class="learn-play-btn" type="button" aria-label="Play: Understanding Your FlowType — A Visual Guide">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3l14 9-14 9V3z"/></svg>
+              </button>
+              <span class="learn-duration-badge">12 min</span>
+            </div>
+            <div class="learn-card-body">
+              <div class="guide-meta">
+                <span class="guide-tag learn-tag--video">VIDEO</span>
+              </div>
+              <h3 class="guide-title">Understanding Your FlowType — A Visual Guide</h3>
+              <p class="guide-excerpt">An animated walkthrough of all eight FlowTypes — what they look like in the real world and how to recognise your own navigation pattern in action.</p>
+              <a href="#" class="guide-link">
+                Watch the video
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="learn-card learn-card--video reveal-card" data-category="videos">
+            <div class="learn-video-thumb">
+              <svg class="learn-video-topo" viewBox="0 0 320 180" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <path d="M-20,90 C80,50 140,140 220,70 C300,0 340,80 380,50" stroke="rgba(16,185,129,.5)" stroke-width="2" fill="none" stroke-dasharray="5 4"/>
+                <path d="M-20,120 C90,70 160,160 250,90 C340,20 380,110 420,80" stroke="rgba(16,185,129,.25)" stroke-width="1.5" fill="none"/>
+                <circle cx="220" cy="70" r="8" fill="rgba(16,185,129,.6)"/>
+                <circle cx="220" cy="70" r="4" fill="rgba(16,185,129,1)"/>
+              </svg>
+              <button class="learn-play-btn" type="button" aria-label="Play: Body Doubling — Why Working Near Others Helps">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3l14 9-14 9V3z"/></svg>
+              </button>
+              <span class="learn-duration-badge">8 min</span>
+            </div>
+            <div class="learn-card-body">
+              <div class="guide-meta">
+                <span class="guide-tag learn-tag--video">VIDEO</span>
+              </div>
+              <h3 class="guide-title">Body Doubling: Why Working Near Others Helps</h3>
+              <p class="guide-excerpt">Why having someone nearby — even virtually — helps many people stay focused. Plus practical ways to use body doubling even when you're working alone.</p>
+              <a href="#" class="guide-link">
+                Watch the video
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="learn-card learn-card--video reveal-card" data-category="videos">
+            <div class="learn-video-thumb">
+              <svg class="learn-video-topo" viewBox="0 0 320 180" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <path d="M-20,110 C60,70 140,150 220,90 C300,30 350,100 390,70" stroke="rgba(245,158,11,.5)" stroke-width="2" fill="none" stroke-dasharray="5 4"/>
+                <path d="M-20,140 C70,90 160,170 250,110 C340,50 380,130 420,100" stroke="rgba(245,158,11,.25)" stroke-width="1.5" fill="none"/>
+                <circle cx="220" cy="90" r="8" fill="rgba(245,158,11,.6)"/>
+                <circle cx="220" cy="90" r="4" fill="rgba(245,158,11,1)"/>
+              </svg>
+              <button class="learn-play-btn" type="button" aria-label="Play: Morning Routines That Actually Work for ADHD Brains">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3l14 9-14 9V3z"/></svg>
+              </button>
+              <span class="learn-duration-badge">15 min</span>
+            </div>
+            <div class="learn-card-body">
+              <div class="guide-meta">
+                <span class="guide-tag learn-tag--video">VIDEO</span>
+              </div>
+              <h3 class="guide-title">Morning Routines That Actually Work for ADHD Brains</h3>
+              <p class="guide-excerpt">Forget the 5am club. Here's how to design a morning sequence that works with your neurology — not against it — so you can actually show up for your day.</p>
+              <a href="#" class="guide-link">
+                Watch the video
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- ===== MUSIC ===== -->
+
+          <article class="learn-card learn-card--music reveal-card" data-category="music">
+            <div class="learn-music-visual" aria-hidden="true">
+              <!-- Waveform decoration -->
+              <svg class="learn-waveform" viewBox="0 0 300 110" fill="none" preserveAspectRatio="xMidYMid slice">
+                <rect x="10"  y="35" width="8" height="40" rx="4" fill="var(--primary-light)"/>
+                <rect x="26"  y="20" width="8" height="70" rx="4" fill="var(--primary-light)"/>
+                <rect x="42"  y="45" width="8" height="20" rx="4" fill="var(--primary-light)"/>
+                <rect x="58"  y="10" width="8" height="90" rx="4" fill="var(--primary-light)"/>
+                <rect x="74"  y="30" width="8" height="50" rx="4" fill="var(--primary-light)"/>
+                <rect x="90"  y="50" width="8" height="15" rx="4" fill="var(--primary-light)"/>
+                <rect x="106" y="25" width="8" height="60" rx="4" fill="var(--primary-light)"/>
+                <rect x="122" y="40" width="8" height="30" rx="4" fill="var(--primary-light)"/>
+                <rect x="138" y="15" width="8" height="80" rx="4" fill="var(--primary-light)"/>
+                <rect x="154" y="35" width="8" height="40" rx="4" fill="var(--primary-light)"/>
+                <rect x="170" y="55" width="8" height="10" rx="4" fill="var(--primary-light)"/>
+                <rect x="186" y="20" width="8" height="70" rx="4" fill="var(--primary-light)"/>
+                <rect x="202" y="42" width="8" height="26" rx="4" fill="var(--primary-light)"/>
+                <rect x="218" y="30" width="8" height="50" rx="4" fill="var(--primary-light)"/>
+                <rect x="234" y="18" width="8" height="74" rx="4" fill="var(--primary-light)"/>
+                <rect x="250" y="48" width="8" height="14" rx="4" fill="var(--primary-light)"/>
+                <rect x="266" y="28" width="8" height="54" rx="4" fill="var(--primary-light)"/>
+                <rect x="282" y="38" width="8" height="34" rx="4" fill="var(--primary-light)"/>
+              </svg>
+              <span class="learn-music-icon">&#x1F3A7;</span>
+            </div>
+            <div class="learn-card-body">
+              <div class="guide-meta">
+                <span class="guide-tag learn-tag--music">PLAYLIST</span>
+                <span class="guide-read-time">12 tracks</span>
+              </div>
+              <h3 class="guide-title">Deep Work Drift</h3>
+              <p class="guide-excerpt">For Pathfinders and Cartographers in the zone. Ambient textures that sustain concentration without demanding any of your attention.</p>
+              <div class="learn-mood-tags">
+                <span class="learn-mood-tag">Deep Focus</span>
+              </div>
+              <a href="#" class="guide-link">
+                Listen now
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="learn-card learn-card--music reveal-card" data-category="music">
+            <div class="learn-music-visual" aria-hidden="true">
+              <svg class="learn-waveform" viewBox="0 0 300 110" fill="none" preserveAspectRatio="xMidYMid slice">
+                <rect x="10"  y="48" width="8" height="14" rx="4" fill="var(--success)"/>
+                <rect x="26"  y="38" width="8" height="34" rx="4" fill="var(--success)"/>
+                <rect x="42"  y="52" width="8" height="10" rx="4" fill="var(--success)"/>
+                <rect x="58"  y="32" width="8" height="46" rx="4" fill="var(--success)"/>
+                <rect x="74"  y="44" width="8" height="22" rx="4" fill="var(--success)"/>
+                <rect x="90"  y="54" width="8" height="8"  rx="4" fill="var(--success)"/>
+                <rect x="106" y="36" width="8" height="38" rx="4" fill="var(--success)"/>
+                <rect x="122" y="46" width="8" height="18" rx="4" fill="var(--success)"/>
+                <rect x="138" y="28" width="8" height="54" rx="4" fill="var(--success)"/>
+                <rect x="154" y="48" width="8" height="14" rx="4" fill="var(--success)"/>
+                <rect x="170" y="56" width="8" height="6"  rx="4" fill="var(--success)"/>
+                <rect x="186" y="34" width="8" height="42" rx="4" fill="var(--success)"/>
+                <rect x="202" y="50" width="8" height="10" rx="4" fill="var(--success)"/>
+                <rect x="218" y="40" width="8" height="30" rx="4" fill="var(--success)"/>
+                <rect x="234" y="30" width="8" height="50" rx="4" fill="var(--success)"/>
+                <rect x="250" y="52" width="8" height="8"  rx="4" fill="var(--success)"/>
+                <rect x="266" y="42" width="8" height="26" rx="4" fill="var(--success)"/>
+                <rect x="282" y="48" width="8" height="14" rx="4" fill="var(--success)"/>
+              </svg>
+              <span class="learn-music-icon">&#x1F3B6;</span>
+            </div>
+            <div class="learn-card-body">
+              <div class="guide-meta">
+                <span class="guide-tag learn-tag--music">PLAYLIST</span>
+                <span class="guide-read-time">8 tracks</span>
+              </div>
+              <h3 class="guide-title">Gentle Momentum</h3>
+              <p class="guide-excerpt">Low-stimulation soundscapes for days when your nervous system needs a gentle landing strip, not a runway. Calm, forward-moving, forgiving.</p>
+              <div class="learn-mood-tags">
+                <span class="learn-mood-tag">Calm Flow</span>
+              </div>
+              <a href="#" class="guide-link">
+                Listen now
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="learn-card learn-card--music reveal-card" data-category="music">
+            <div class="learn-music-visual" aria-hidden="true">
+              <svg class="learn-waveform" viewBox="0 0 300 110" fill="none" preserveAspectRatio="xMidYMid slice">
+                <rect x="10"  y="20" width="8" height="70" rx="4" fill="var(--accent)"/>
+                <rect x="26"  y="10" width="8" height="90" rx="4" fill="var(--accent)"/>
+                <rect x="42"  y="30" width="8" height="50" rx="4" fill="var(--accent)"/>
+                <rect x="58"  y="5"  width="8" height="100" rx="4" fill="var(--accent)"/>
+                <rect x="74"  y="22" width="8" height="66" rx="4" fill="var(--accent)"/>
+                <rect x="90"  y="38" width="8" height="34" rx="4" fill="var(--accent)"/>
+                <rect x="106" y="12" width="8" height="86" rx="4" fill="var(--accent)"/>
+                <rect x="122" y="28" width="8" height="54" rx="4" fill="var(--accent)"/>
+                <rect x="138" y="8"  width="8" height="94" rx="4" fill="var(--accent)"/>
+                <rect x="154" y="20" width="8" height="70" rx="4" fill="var(--accent)"/>
+                <rect x="170" y="40" width="8" height="30" rx="4" fill="var(--accent)"/>
+                <rect x="186" y="14" width="8" height="82" rx="4" fill="var(--accent)"/>
+                <rect x="202" y="26" width="8" height="58" rx="4" fill="var(--accent)"/>
+                <rect x="218" y="18" width="8" height="74" rx="4" fill="var(--accent)"/>
+                <rect x="234" y="6"  width="8" height="98" rx="4" fill="var(--accent)"/>
+                <rect x="250" y="32" width="8" height="46" rx="4" fill="var(--accent)"/>
+                <rect x="266" y="16" width="8" height="78" rx="4" fill="var(--accent)"/>
+                <rect x="282" y="24" width="8" height="62" rx="4" fill="var(--accent)"/>
+              </svg>
+              <span class="learn-music-icon">&#x26A1;</span>
+            </div>
+            <div class="learn-card-body">
+              <div class="guide-meta">
+                <span class="guide-tag learn-tag--music">PLAYLIST</span>
+                <span class="guide-read-time">15 tracks</span>
+              </div>
+              <h3 class="guide-title">Creative Storm</h3>
+              <p class="guide-excerpt">For Explorers and Current Readers in creative mode. Energising, movement-friendly beats that keep ideas sparking without overwhelming the system.</p>
+              <div class="learn-mood-tags">
+                <span class="learn-mood-tag">Creative Energy</span>
+              </div>
+              <a href="#" class="guide-link">
+                Listen now
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- ===== TOOLS ===== -->
+
+          <article class="learn-card learn-card--tool reveal-card" data-category="tools">
+            <span class="learn-tool-icon" aria-hidden="true">&#x23F1;&#xFE0F;</span>
+            <div class="learn-card-body">
+              <div class="guide-meta">
+                <span class="guide-tag learn-tag--tool">TOOL</span>
+              </div>
+              <h3 class="guide-title">Focus Timers</h3>
+              <p class="guide-excerpt">Work with your brain's natural intervals, not against them. Visible countdowns close the gap between now and the deadline — and give your brain a clear finish line to aim for.</p>
+              <a href="index.html#tools" class="guide-link">
+                Explore this tool
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="learn-card learn-card--tool reveal-card" data-category="tools">
+            <span class="learn-tool-icon" aria-hidden="true">&#x1F91D;</span>
+            <div class="learn-card-body">
+              <div class="guide-meta">
+                <span class="guide-tag learn-tag--tool">TOOL</span>
+              </div>
+              <h3 class="guide-title">Body Doubling Apps</h3>
+              <p class="guide-excerpt">A virtual co-presence that can help you focus without requiring conversation. Pairs of navigators work side-by-side, creating accountability through shared presence.</p>
+              <a href="index.html#tools" class="guide-link">
+                Explore this tool
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="learn-card learn-card--tool reveal-card" data-category="tools">
+            <span class="learn-tool-icon" aria-hidden="true">&#x1F916;</span>
+            <div class="learn-card-body">
+              <div class="guide-meta">
+                <span class="guide-tag learn-tag--tool">TOOL</span>
+              </div>
+              <h3 class="guide-title">AI Assistants</h3>
+              <p class="guide-excerpt">Your always-available co-navigator. Offload planning, task breakdown, and working memory onto a tireless digital companion — so your brain stays free for the work that actually needs you.</p>
+              <a href="index.html#tools" class="guide-link">
+                Explore this tool
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+
+        </div><!-- /#learn-grid -->
+
+      </div>
+    </section>
+
+    <!-- ============================
+         WAITLIST / SUBSCRIBE SECTION
+         ============================ -->
+    <section class="section subscribe-section" id="waitlist" aria-labelledby="waitlist-title">
+      <div class="container">
+        <div class="subscribe-card">
+          <!-- Decorative path lines -->
+          <div class="subscribe-bg-path" aria-hidden="true">
+            <svg viewBox="0 0 800 200" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+              <path d="M0,100 C100,60 200,140 300,80 C400,20 500,100 600,60 C700,20 750,80 800,50" stroke="rgba(255,255,255,0.12)" stroke-width="2" fill="none"/>
+              <path d="M0,130 C120,80 220,160 340,100 C460,40 560,120 680,80 C780,50 800,90 800,80" stroke="rgba(255,255,255,0.08)" stroke-width="1.5" fill="none"/>
+              <path d="M0,70 C80,40 180,100 280,60 C380,20 480,80 600,40 C720,0 780,50 800,30" stroke="rgba(255,255,255,0.06)" stroke-width="1" fill="none"/>
+            </svg>
+          </div>
+
+          <div class="subscribe-content">
+            <div class="subscribe-icon" aria-hidden="true">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                <circle cx="24" cy="24" r="22" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"/>
+                <circle cx="24" cy="24" r="14" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+                <circle cx="24" cy="24" r="5" fill="rgba(255,255,255,0.9)"/>
+                <line x1="24" y1="2" x2="24" y2="10" stroke="rgba(255,255,255,0.7)" stroke-width="2" stroke-linecap="round"/>
+                <line x1="24" y1="38" x2="24" y2="46" stroke="rgba(255,255,255,0.4)" stroke-width="1.5" stroke-linecap="round"/>
+                <line x1="2" y1="24" x2="10" y2="24" stroke="rgba(255,255,255,0.4)" stroke-width="1.5" stroke-linecap="round"/>
+                <line x1="38" y1="24" x2="46" y2="24" stroke="rgba(255,255,255,0.4)" stroke-width="1.5" stroke-linecap="round"/>
+                <line x1="24" y1="2" x2="28" y2="9" stroke="rgba(245,158,11,0.9)" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+
+            <h2 class="h2 subscribe-title" id="waitlist-title">Ready to start your journey?</h2>
+            <p class="subscribe-sub">
+              A course, trail guides, and tools designed for how your brain actually works are planned. No overwhelm, no guilt — just support. The waitlist is not open yet.
+            </p>
+
+            <!-- Subscribe form (unique IDs to avoid collision with index.html) -->
+            <form class="subscribe-form" id="subscribe-form-learn" novalidate>
+              <div class="form-row">
+                <label class="sr-only" for="email-input-learn">Email address</label>
+                <input
+                  class="form-input"
+                  type="email"
+                  id="email-input-learn"
+                  name="email"
+                  placeholder="Newsletter coming soon"
+                  autocomplete="email"
+                  disabled
+                  required
+                  aria-required="true"
+                  aria-describedby="email-error-learn"
+                >
+                <button class="btn btn-subscribe" type="submit" disabled>
+                  Coming soon
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+              </div>
+              <p class="subscribe-soon" role="note">Newsletter coming soon. Sign-ups are not open yet, and no email addresses are collected.</p>
+              <p class="form-error sr-only" id="email-error-learn" role="alert" aria-live="polite"></p>
+
+              <label class="form-checkbox">
+                <input type="checkbox" name="deepdive" id="deepdive-learn" disabled>
+                <span class="checkbox-custom" aria-hidden="true"></span>
+                <span class="checkbox-label">Also send me the FlowType deep dive (optional)</span>
+              </label>
+
+              <p class="form-privacy">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+                No email addresses are collected on this site.
+              </p>
+            </form>
+
+            <!-- Success message -->
+            <div class="subscribe-success" id="subscribe-success-learn" hidden role="status" aria-live="polite">
+              <span class="success-icon" aria-hidden="true">&#x1F9ED;</span>
+              <p>Newsletter coming soon. Sign-ups are not open yet, so no email address was saved.</p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main><!-- /#main-content -->
+
+  <!-- ============================
+       FOOTER
+       ============================ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+
+      <div class="footer-brand">
+        <a class="logo footer-logo" href="index.html" aria-label="Navigated home">
+          <svg class="logo-icon" width="24" height="24" viewBox="0 0 28 28" fill="none" aria-hidden="true" focusable="false">
+            <circle cx="14" cy="14" r="12" stroke="var(--primary-light)" stroke-width="2"/>
+            <circle cx="14" cy="14" r="3" fill="var(--accent)"/>
+            <line x1="14" y1="2" x2="14" y2="6" stroke="var(--primary-light)" stroke-width="2" stroke-linecap="round"/>
+            <line x1="14" y1="22" x2="14" y2="26" stroke="var(--primary-light)" stroke-width="2" stroke-linecap="round"/>
+            <line x1="2" y1="14" x2="6" y2="14" stroke="var(--primary-light)" stroke-width="2" stroke-linecap="round"/>
+            <line x1="22" y1="14" x2="26" y2="14" stroke="var(--primary-light)" stroke-width="2" stroke-linecap="round"/>
+            <line x1="14" y1="2" x2="17" y2="7" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+          <span class="logo-text">Navigated</span>
+        </a>
+        <p class="footer-tagline">Built for brilliant minds.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+
+        <div class="footer-col">
+          <h3 class="footer-col-title">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html#flowtypes">FlowType</a></li>
+            <li><a href="index.html#tools">Tools</a></li>
+            <li><a href="learn.html" aria-current="page">Learn</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-col-title">Resources</h3>
+          <ul class="footer-links">
+            <li><a href="#library">Trail Guides</a></li>
+            <li><a href="index.html#flowtypes">FlowType Quiz</a></li>
+            <li><a href="index.html#tools">Tool Reviews</a></li>
+            <li><a href="#waitlist">Newsletter</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-col-title">Accessibility</h3>
+          <ul class="footer-links">
+            <li><a href="#" class="a11y-panel-trigger" data-a11y-panel>Text Resize</a></li>
+            <li><a href="#" class="a11y-panel-trigger" data-a11y-panel>High Contrast</a></li>
+            <li><a href="#" class="a11y-panel-trigger" data-a11y-panel>Reduced Motion</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-col-title">Connect</h3>
+          <ul class="footer-links">
+            <li><a href="#waitlist">Newsletter</a></li>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p class="footer-copy">&copy; 2025 Navigated. Made with intention for divergent minds.</p>
+        <p class="footer-disclaimer">Navigated shares ideas and tools for information only. It is not medical or psychological advice.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================
+       ACCESSIBILITY PANEL
+       ============================ -->
+  <div class="a11y-panel-backdrop" id="a11y-panel-backdrop" aria-hidden="true"></div>
+  <div class="a11y-panel" id="a11y-panel" role="dialog" aria-modal="true" aria-labelledby="a11y-panel-title" aria-hidden="true">
+    <header class="a11y-panel-header">
+      <h2 class="a11y-panel-title" id="a11y-panel-title">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="4" r="1"/>
+          <path d="M12 6v4"/>
+          <path d="M6 10l6 2 6-2"/>
+          <path d="M9 14l-2 8"/>
+          <path d="M15 14l2 8"/>
+        </svg>
+        Accessibility
+      </h2>
+      <button class="a11y-panel-close" id="a11y-panel-close" type="button" aria-label="Close accessibility settings">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </header>
+
+    <div class="a11y-panel-body">
+      <!-- Text Size -->
+      <div class="a11y-section">
+        <h3 class="a11y-section-title">Text Size</h3>
+        <p class="a11y-section-desc">Adjust the size of text across the site.</p>
+        <div class="a11y-slider-wrap">
+          <div class="a11y-slider-header">
+            <span class="a11y-slider-label">Font Size</span>
+            <span class="a11y-slider-value" id="a11y-text-size-value">100%</span>
+          </div>
+          <input 
+            type="range" 
+            class="a11y-slider" 
+            id="a11y-text-size" 
+            min="80" 
+            max="150" 
+            step="5" 
+            value="100"
+            aria-label="Text size"
+            aria-valuemin="80"
+            aria-valuemax="150"
+            aria-valuenow="100"
+            aria-valuetext="100 percent"
+          >
+          <div class="a11y-slider-ticks" aria-hidden="true">
+            <span>80%</span>
+            <span>100%</span>
+            <span>150%</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contrast -->
+      <div class="a11y-section">
+        <h3 class="a11y-section-title">Contrast</h3>
+        <p class="a11y-section-desc">Adjust color contrast for better visibility.</p>
+        <div class="a11y-radio-group" role="radiogroup" aria-label="Contrast mode">
+          <label class="a11y-radio-option is-selected" data-contrast-option="normal">
+            <input type="radio" class="a11y-radio-input" name="a11y-contrast" value="normal" checked>
+            <span class="a11y-radio-indicator" aria-hidden="true"></span>
+            <span class="a11y-radio-label">Normal</span>
+          </label>
+          <label class="a11y-radio-option" data-contrast-option="high">
+            <input type="radio" class="a11y-radio-input" name="a11y-contrast" value="high">
+            <span class="a11y-radio-indicator" aria-hidden="true"></span>
+            <span class="a11y-radio-label">Higher Contrast</span>
+          </label>
+          <label class="a11y-radio-option" data-contrast-option="inverted">
+            <input type="radio" class="a11y-radio-input" name="a11y-contrast" value="inverted">
+            <span class="a11y-radio-indicator" aria-hidden="true"></span>
+            <span class="a11y-radio-label">Inverted Colors</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Reduced Motion -->
+      <div class="a11y-section">
+        <h3 class="a11y-section-title">Motion</h3>
+        <p class="a11y-section-desc">Reduce or disable animations and transitions.</p>
+        <div class="a11y-toggle-wrap">
+          <span class="a11y-toggle-label">Reduce Motion</span>
+          <button class="a11y-toggle" id="a11y-motion-toggle" type="button" role="switch" aria-pressed="false" aria-label="Reduce motion">
+            <span class="a11y-toggle-thumb" aria-hidden="true"></span>
+          </button>
+        </div>
+        <p class="a11y-system-hint" id="a11y-system-motion-hint">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/>
+            <line x1="12" y1="16" x2="12" y2="12"/>
+            <line x1="12" y1="8" x2="12.01" y2="8"/>
+          </svg>
+          <span>Your system preference is currently enabled.</span>
+        </p>
+      </div>
+    </div>
+
+    <footer class="a11y-panel-footer">
+      <button class="a11y-reset-btn" id="a11y-reset-btn" type="button">Reset to Defaults</button>
+    </footer>
+  </div>
+
+  <!-- Live region for accessibility announcements -->
+  <div class="a11y-live-region" id="a11y-live-region" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="src/main.js"></script>
+</body>
+</html>

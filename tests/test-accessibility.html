@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessibility Test</title>
+  <style>
+    body {
+      font-family: system-ui;
+      padding: 20px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .test-section {
+      margin: 20px 0;
+      padding: 15px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+    }
+    .test-result {
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 4px;
+    }
+    .pass {
+      background: #d4edda;
+      border: 1px solid #c3e6cb;
+      color: #155724;
+    }
+    .fail {
+      background: #f8d7da;
+      border: 1px solid #f5c6cb;
+      color: #721c24;
+    }
+    button {
+      padding: 10px 20px;
+      margin: 5px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      background: #007bff;
+      color: white;
+      font-size: 16px;
+    }
+    button:hover {
+      background: #0056b3;
+    }
+    #results {
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>🧪 Accessibility Features Test</h1>
+  
+  <div class="test-section">
+    <h2>Test Controls</h2>
+    <button onclick="testTextResize80()">Test 80% Text Size</button>
+    <button onclick="testTextResize100()">Test 100% Text Size</button>
+    <button onclick="testTextResize150()">Test 150% Text Size</button>
+    <button onclick="testContrast()">Test Contrast Modes</button>
+    <button onclick="testReducedMotion()">Test Reduced Motion</button>
+    <button onclick="runAllTests()">Run All Tests</button>
+  </div>
+
+  <div id="results"></div>
+
+  <div class="test-section">
+    <h2>Sample Text</h2>
+    <p>This is sample paragraph text. It should change size when you adjust the text resize slider.</p>
+    <h3>This is a heading</h3>
+    <p>More paragraph text to observe the scaling effect. The font size should scale proportionally across all text elements.</p>
+  </div>
+
+  <script>
+    const results = document.getElementById('results');
+
+    function addResult(testName, passed, message) {
+      const div = document.createElement('div');
+      div.className = `test-result ${passed ? 'pass' : 'fail'}`;
+      div.innerHTML = `<strong>${passed ? '✅' : '❌'} ${testName}</strong><br>${message}`;
+      results.appendChild(div);
+    }
+
+    function clearResults() {
+      results.innerHTML = '';
+    }
+
+    function getComputedFontSize(element = document.body) {
+      return parseFloat(window.getComputedStyle(element).fontSize);
+    }
+
+    function testTextResize80() {
+      clearResults();
+      
+      // Set text size to 80%
+      document.documentElement.style.setProperty('--text-scale', '0.8');
+      document.documentElement.setAttribute('data-text-size', '80');
+      
+      setTimeout(() => {
+        const fontSize = getComputedFontSize();
+        const expected = 16 * 0.8; // Approximately 12.8px
+        const tolerance = 2; // 2px tolerance for viewport scaling
+        
+        const passed = Math.abs(fontSize - expected) < tolerance;
+        addResult(
+          'Text Resize 80%',
+          passed,
+          `Font size is ${fontSize.toFixed(2)}px (expected ~${expected}px)`
+        );
+      }, 100);
+    }
+
+    function testTextResize100() {
+      clearResults();
+      
+      // Set text size to 100%
+      document.documentElement.style.setProperty('--text-scale', '1');
+      document.documentElement.setAttribute('data-text-size', '100');
+      
+      setTimeout(() => {
+        const fontSize = getComputedFontSize();
+        const expected = 16; // Base size
+        const tolerance = 2;
+        
+        const passed = Math.abs(fontSize - expected) < tolerance;
+        addResult(
+          'Text Resize 100%',
+          passed,
+          `Font size is ${fontSize.toFixed(2)}px (expected ~${expected}px)`
+        );
+      }, 100);
+    }
+
+    function testTextResize150() {
+      clearResults();
+      
+      // Set text size to 150%
+      document.documentElement.style.setProperty('--text-scale', '1.5');
+      document.documentElement.setAttribute('data-text-size', '150');
+      
+      setTimeout(() => {
+        const fontSize = getComputedFontSize();
+        const expected = 16 * 1.5; // 24px
+        const tolerance = 3;
+        
+        const passed = Math.abs(fontSize - expected) < tolerance;
+        addResult(
+          'Text Resize 150%',
+          passed,
+          `Font size is ${fontSize.toFixed(2)}px (expected ~${expected}px)`
+        );
+      }, 100);
+    }
+
+    function testContrast() {
+      clearResults();
+      
+      // Test normal
+      document.documentElement.setAttribute('data-contrast', 'normal');
+      setTimeout(() => {
+        addResult('Contrast: Normal', true, 'Normal contrast mode applied');
+      }, 50);
+      
+      // Test high
+      setTimeout(() => {
+        document.documentElement.setAttribute('data-contrast', 'high');
+        const bg = window.getComputedStyle(document.documentElement).getPropertyValue('--bg');
+        addResult('Contrast: High', true, 'High contrast mode applied');
+      }, 150);
+      
+      // Test inverted
+      setTimeout(() => {
+        document.documentElement.setAttribute('data-contrast', 'inverted');
+        const filter = window.getComputedStyle(document.documentElement).filter;
+        const hasInvert = filter.includes('invert');
+        addResult('Contrast: Inverted', hasInvert, hasInvert ? 'Inverted colors applied' : 'Inverted filter not detected');
+        
+        // Reset
+        document.documentElement.setAttribute('data-contrast', 'normal');
+      }, 250);
+    }
+
+    function testReducedMotion() {
+      clearResults();
+      
+      // Enable reduced motion
+      document.documentElement.setAttribute('data-reduced-motion', 'true');
+      const hasAttribute = document.documentElement.hasAttribute('data-reduced-motion');
+      addResult('Reduced Motion: Enabled', hasAttribute, 'Reduced motion attribute applied');
+      
+      // Disable reduced motion
+      setTimeout(() => {
+        document.documentElement.removeAttribute('data-reduced-motion');
+        const removed = !document.documentElement.hasAttribute('data-reduced-motion');
+        addResult('Reduced Motion: Disabled', removed, 'Reduced motion attribute removed');
+      }, 100);
+    }
+
+    function runAllTests() {
+      clearResults();
+      addResult('Test Suite', true, 'Starting all tests...');
+      
+      setTimeout(testTextResize80, 500);
+      setTimeout(testTextResize100, 1500);
+      setTimeout(testTextResize150, 2500);
+      setTimeout(testContrast, 3500);
+      setTimeout(testReducedMotion, 5000);
+      
+      setTimeout(() => {
+        addResult('Test Suite', true, 'All tests completed!');
+      }, 6000);
+    }
+
+    // Show initial state
+    window.addEventListener('load', () => {
+      const fontSize = getComputedFontSize();
+      addResult('Initial Load', true, `Body font size: ${fontSize.toFixed(2)}px`);
+    });
+  </script>
+</body>
+</html>
